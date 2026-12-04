@@ -1,0 +1,123 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/inter/Inter_18pt-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/inter/Inter_18pt-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/inter/Inter_18pt-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('/fonts/inter/Inter_18pt-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --bs-primary: #007bff;
+    --bs-primary-rgb: 0, 123, 255;
+    --bs-link-color: #007bff;
+    --bs-link-hover-color: #0d47a1;
+    --bs-body-font-family: 'Inter', Arial, sans-serif;
+    --bs-body-font-size: 16px;
+    --bs-body-bg: #f4f6f9;
+    --bs-border-color: #dee2e6;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+h1,
+.h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+h2,
+.h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+h3,
+.h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+small,
+.form-text {
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.bg-accent-dark {
+    background-color: #0d47a1 !important;
+    color: #ffffff !important;
+}
+
+.bg-surface-gray {
+    background-color: #ced4da !important;
+}
+
+.bg-context-gray {
+    background-color: #dee2e6 !important;
+}
+
+.btn-primary {
+    --bs-btn-bg: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #0d47a1;
+    --bs-btn-hover-border-color: #0d47a1;
+    --bs-btn-active-bg: #0d47a1;
+    --bs-btn-active-border-color: #0d47a1;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #007bff;
+    --bs-btn-border-color: #007bff;
+    --bs-btn-hover-bg: #007bff;
+    --bs-btn-hover-border-color: #007bff;
+}
+
+.form-select::picker-icon {
+    display: none;
+}
+
+.course-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.carousel-item img {
+    height: 280px;
+    object-fit: cover;
+}
